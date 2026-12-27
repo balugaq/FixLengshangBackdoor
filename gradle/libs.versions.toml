@@ -15,7 +15,7 @@ jetbrains-annotations = "24.1.0"     # 原 pom: 24.1.0 (compile)
 guizhan-lib-plugin = "2.3.0"         # 原 pom: 2.3.0 (provided)，Maven Central 可解析，保留
 # Plugins
 shadow = "9.6.1"
-run-paper = "3.1.0"
+run-paper = "3.2.0"
 
 [libraries]
 spigot-api = { module = "org.spigotmc:spigot-api", version.ref = "spigot-api" }
